@@ -67,7 +67,7 @@ export class InvoiceNinjaClient {
       "X-API-TOKEN": this.apiToken,
       "X-Requested-With": "XMLHttpRequest",
       Accept: "application/json",
-      "User-Agent": "invoicing-mcp/0.1.0",
+      "User-Agent": "invoiceninja-invoicing-mcp/0.1.0",
     };
 
     let body: string | undefined;

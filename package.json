@@ -1,11 +1,11 @@
 {
-  "name": "invoicing-mcp",
+  "name": "invoiceninja-invoicing-mcp",
   "version": "0.1.0",
   "description": "MCP server for Invoice Ninja (invoicing.co) — manage clients, invoices, payments, and products",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "invoicing-mcp": "dist/index.js"
+    "invoiceninja-invoicing-mcp": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",

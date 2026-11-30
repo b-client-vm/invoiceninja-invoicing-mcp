@@ -1,4 +1,4 @@
-# invoicing-mcp
+# invoiceninja-invoicing-mcp
 
 Open-source MCP (Model Context Protocol) server for [Invoice Ninja v5](https://api-docs.invoicing.co/) (`invoicing.co` and self-hosted instances). Focused on day-to-day invoicing workflows: managing clients, creating/updating/sending invoices, marking invoices paid, recording payments, and managing products.
 
@@ -23,7 +23,7 @@ Open-source MCP (Model Context Protocol) server for [Invoice Ninja v5](https://a
 ## Setup
 
 ```bash
-cd /projects/invoicing-mcp
+cd /projects/invoiceninja-invoicing-mcp
 npm install
 npm run build
 ```
@@ -40,7 +40,7 @@ Configure credentials via environment variables (never commit plaintext tokens):
   "mcpServers": {
     "invoicing": {
       "command": "node",
-      "args": ["/projects/invoicing-mcp/dist/index.js"],
+      "args": ["/projects/invoiceninja-invoicing-mcp/dist/index.js"],
       "env": {
         "INVOICING_API_TOKEN": "YOUR_API_TOKEN"
       }
@@ -52,7 +52,7 @@ Configure credentials via environment variables (never commit plaintext tokens):
 Test with the public Invoice Ninja demo sandbox:
 
 ```bash
-INVOICING_API_TOKEN=TOKEN INVOICING_BASE_URL=https://demo.invoiceninja.com node /projects/invoicing-mcp/dist/index.js
+INVOICING_API_TOKEN=TOKEN INVOICING_BASE_URL=https://demo.invoiceninja.com node /projects/invoiceninja-invoicing-mcp/dist/index.js
 ```
 
 ## Tool Reference

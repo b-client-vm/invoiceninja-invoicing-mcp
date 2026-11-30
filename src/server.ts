@@ -7,7 +7,7 @@ import { registerProductTools } from "./tools/products.js";
 
 export function createInvoicingServer(client: InvoiceNinjaClient): McpServer {
   const server = new McpServer({
-    name: "invoicing-mcp",
+    name: "invoiceninja-invoicing-mcp",
     version: "0.1.0",
   });
 

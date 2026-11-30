@@ -10,9 +10,9 @@ async function main(): Promise<void> {
     client = InvoiceNinjaClient.fromEnv();
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
-    console.error(`[invoicing-mcp] Configuration error: ${message}`);
+    console.error(`[invoiceninja-invoicing-mcp] Configuration error: ${message}`);
     console.error(
-      "[invoicing-mcp] Set INVOICING_API_TOKEN (and optionally INVOICING_BASE_URL, defaults to https://invoicing.co)."
+      "[invoiceninja-invoicing-mcp] Set INVOICING_API_TOKEN (and optionally INVOICING_BASE_URL, defaults to https://invoicing.co)."
     );
     process.exit(1);
   }
@@ -23,6 +23,6 @@ async function main(): Promise<void> {
 }
 
 main().catch((err) => {
-  console.error("[invoicing-mcp] Fatal error:", err);
+  console.error("[invoiceninja-invoicing-mcp] Fatal error:", err);
   process.exit(1);
 });

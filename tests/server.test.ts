@@ -84,7 +84,7 @@ describe("InvoiceNinjaClient", () => {
   });
 });
 
-describe("invoicing-mcp server", () => {
+describe("invoiceninja-invoicing-mcp server", () => {
   it("exposes all expected client, invoice, payment, and product tools", async () => {
     const { mcpClient, close } = await connectTestServer(() => ({ body: {} }));
     try {
